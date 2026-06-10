@@ -203,7 +203,7 @@ __topic__:
 
 ```bash
 source .venv/bin/activate
-python src/data_mapper.py 2025-06-06 -o ./output
+python src/data_mapper.py data/2025-06-06 -o ./output
 ```
 
 实现代码：[src/data_mapper.py](../src/data_mapper.py)

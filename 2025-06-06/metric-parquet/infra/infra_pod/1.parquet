@@ -1,1 +1,0 @@
-{"time":"2025-06-05T16:00:00Z","cf":"null","device":"null","instance":"aiops-k8s-01","kpi_key":"pod_cpu_usage","kpi_name":"CPU使用率","kubernetes_node":"null","mountpoint":"null","namespace":"hipstershop","object_type":"pod","pod":"checkoutservice-1","pod_cpu_usage":0,"sql_type":"null","type":"null"}

@@ -1,3 +1,6 @@
+# Data files (too large)
+data/
+
 # Python virtual environment
 .venv/
 
@@ -15,3 +18,4 @@ __pycache__/
 # IDE
 .vscode/
 .idea/
+
